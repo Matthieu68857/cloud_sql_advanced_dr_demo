@@ -19,6 +19,7 @@ db_pool = sqlalchemy.create_engine(
         database=db_name,
         host=db_host,
     ),
+    poolclass=sqlalchemy.pool.NullPool,
 )
 
 app = FastAPI()
